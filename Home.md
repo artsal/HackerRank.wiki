@@ -16,3 +16,18 @@ https://www.hackerrank.com/challenges/tutorial-intro/problem
 https://www.hackerrank.com/challenges/countingsort4/problem
 https://www.hackerrank.com/challenges/closest-numbers/problem
 https://www.hackerrank.com/challenges/sum-vs-xor/problem
+
+
+24/11/2017
+------------
+
+## Hacker Rank Tricks
+https://github.com/vasu34k123/HackerRankDBS
+
+## Challenges
+https://www.hackerrank.com/challenges/password-cracker/problem
+https://www.hackerrank.com/challenges/arithmetic-expressions/problem
+https://www.hackerrank.com/challenges/recursive-digit-sum/problem
+https://www.hackerrank.com/challenges/lonely-integer/problem
+https://www.hackerrank.com/challenges/sum-vs-xor/problem
+https://www.hackerrank.com/challenges/flipping-bits/problem
